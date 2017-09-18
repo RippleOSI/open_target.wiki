@@ -20,3 +20,8 @@ EtherCIS
 
 Terminology Server
 snolex
+
+| Website | Who | What |
+| :------ |:--- | :--- |
+| [EtherCIS](http://etherCIS.org) | Dean Attali | Creator of Beautiful Jekyll |
+| [EHRServer](http://ouzor.github.io) | Juuso Parkkinen | Data scientist |
