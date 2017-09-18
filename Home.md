@@ -21,7 +21,8 @@ EtherCIS
 Terminology Server
 snolex
 
-| Website | Who | What |
+| Component | Who | What |
 | :------ |:--- | :--- |
-| [EtherCIS](http://etherCIS.org) | Dean Attali | Creator of Beautiful Jekyll |
-| [EHRServer](http://ouzor.github.io) | Juuso Parkkinen | Data scientist |
+| [EtherCIS](http://etherCIS.org) | RippleOSI| Clinical Data Repository |
+| [QEWD-Ripple](http://github.com/rippleosi/qewd-ripple) | RippleOSI | Integration Framework |
+| [PulseTile](http://pulsetile.com) | RippleOSI | UXI Framework |
