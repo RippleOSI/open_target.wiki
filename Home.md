@@ -11,8 +11,8 @@ https://wiki.ohie.org/display/documents/OpenHIE+Architecture
 
 | Component | Who | What |
 | :------ |:--- | :--- |
-| [Auth0](http://auth0.com) | Auth0 | ID & Authentication |
-| [PulseTile](http://pulsetile.com) | RippleOSI | UXI Framework |
-| [QEWD-Ripple](http://github.com/rippleosi/qewd-ripple) | RippleOSI | Integration Framework |
-| [EtherCIS](http://etherCIS.org) | RippleOSI| Clinical Data Repository |
-| [SNOLex](http://snolex.org) | Jay Kola| Terminology Server |
+| ID & Authentication| [Auth0](http://auth0.com) | Auth0 |  
+| UXI Framework| [PulseTile](http://pulsetile.com) | RippleOSI | 
+| Integration Framework | [QEWD-Ripple](http://github.com/rippleosi/qewd-ripple) | RippleOSI | 
+| Clinical Data Repository| [EtherCIS](http://etherCIS.org) | RippleOSI|  
+| Terminology Server| [SNOLex](http://snolex.org) | Jay Kola|  
