@@ -1,4 +1,5 @@
-[Home](/)
+[Home](wiki)
+
 [Introduction](Introduction)
 
 Key elements
