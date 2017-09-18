@@ -7,7 +7,7 @@ An Open Platform towards a "Target Architecture", based on open standards, build
 See this related effort;
 https://wiki.ohie.org/display/documents/OpenHIE+Architecture
 
-
+If you want to raise an issue/ send someone a message or get discussion going, use the Issues for this repo please
 
 | Component | Who | What |
 | :------ |:--- | :--- |
